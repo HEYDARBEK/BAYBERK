@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>/</loc>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>/3d.html</loc>
-    <priority>0.8</priority>
-  </url>
+  <url><loc>https://bayberk.bayberk935.workers.dev/</loc><priority>1.0</priority></url>
+  <url><loc>https://bayberk.bayberk935.workers.dev/3d.html</loc><priority>0.8</priority></url>
+  <url><loc>https://bayberk.bayberk935.workers.dev/sarkilar/fevkalade-maglup.html</loc><priority>0.9</priority></url>
+  <url><loc>https://bayberk.bayberk935.workers.dev/sarkilar/golgemi-taniyorsun.html</loc><priority>0.9</priority></url>
+  <url><loc>https://bayberk.bayberk935.workers.dev/sarkilar/kendimi-ozledim.html</loc><priority>0.9</priority></url>
+  <url><loc>https://bayberk.bayberk935.workers.dev/sarkilar/kirik-pusula.html</loc><priority>0.9</priority></url>
+  <url><loc>https://bayberk.bayberk935.workers.dev/sarkilar/lolo.html</loc><priority>0.9</priority></url>
+  <url><loc>https://bayberk.bayberk935.workers.dev/sarkilar/maas-yatti.html</loc><priority>0.9</priority></url>
+  <url><loc>https://bayberk.bayberk935.workers.dev/sarkilar/olmamis-bir-adam.html</loc><priority>0.9</priority></url>
+  <url><loc>https://bayberk.bayberk935.workers.dev/sarkilar/proletarya.html</loc><priority>0.9</priority></url>
+  <url><loc>https://bayberk.bayberk935.workers.dev/sarkilar/silkedin.html</loc><priority>0.9</priority></url>
+  <url><loc>https://bayberk.bayberk935.workers.dev/sarkilar/son-kursun.html</loc><priority>0.9</priority></url>
 </urlset>
